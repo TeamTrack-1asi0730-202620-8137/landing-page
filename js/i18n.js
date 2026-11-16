@@ -37,6 +37,7 @@
         statCosts: 'Costs ↓',
         statFailures: 'Breakdowns ↓',
         chartAria: 'Preview of the FleetCare dashboard',
+        appPreviewAlt: 'View of the FleetCare app: fleet management',
         fleetStatus: 'Fleet status',
         good: 'Good',
         warning: 'Warning',
@@ -234,6 +235,9 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
       if (el.dataset.i18nAriaEs === undefined) el.dataset.i18nAriaEs = el.getAttribute('aria-label') || '';
     });
+    document.querySelectorAll('[data-i18n-imgalt]').forEach((el) => {
+      if (el.dataset.i18nImgaltEs === undefined) el.dataset.i18nImgaltEs = el.getAttribute('alt') || '';
+    });
     document.querySelectorAll('[data-i18n-title]').forEach((el) => {
       if (el.dataset.i18nTitleEs === undefined) el.dataset.i18nTitleEs = el.getAttribute('title') || '';
     });
@@ -253,6 +257,10 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
       const value = isEs ? el.dataset.i18nAriaEs : lookup(currentLang, el.dataset.i18nAria);
       if (value !== undefined) el.setAttribute('aria-label', value);
+    });
+    document.querySelectorAll('[data-i18n-imgalt]').forEach((el) => {
+      const value = isEs ? el.dataset.i18nImgaltEs : lookup(currentLang, el.dataset.i18nImgalt);
+      if (value !== undefined) el.setAttribute('alt', value);
     });
     document.querySelectorAll('[data-i18n-title]').forEach((el) => {
       const value = isEs ? el.dataset.i18nTitleEs : lookup(currentLang, el.dataset.i18nTitle);
