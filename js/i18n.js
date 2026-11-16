@@ -156,6 +156,12 @@
         location: 'Location',
         locationValue: 'Lima, Peru'
       },
+      video: {
+        productTitle: 'Get to know FleetCare on video',
+        productIframe: 'Video: About the product – FleetCare',
+        teamTitle: 'Meet the team on video',
+        teamIframe: 'Video: About the team – TeamTrack'
+      },
       ctaBox: {
         title: "Start anticipating your fleet's maintenance",
         text: 'Book a demo with our team. No credit card required.'
@@ -228,6 +234,9 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
       if (el.dataset.i18nAriaEs === undefined) el.dataset.i18nAriaEs = el.getAttribute('aria-label') || '';
     });
+    document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+      if (el.dataset.i18nTitleEs === undefined) el.dataset.i18nTitleEs = el.getAttribute('title') || '';
+    });
     document.querySelectorAll('[data-i18n-content]').forEach((el) => {
       if (el.dataset.i18nContentEs === undefined) el.dataset.i18nContentEs = el.getAttribute('content') || '';
     });
@@ -244,6 +253,10 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
       const value = isEs ? el.dataset.i18nAriaEs : lookup(currentLang, el.dataset.i18nAria);
       if (value !== undefined) el.setAttribute('aria-label', value);
+    });
+    document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+      const value = isEs ? el.dataset.i18nTitleEs : lookup(currentLang, el.dataset.i18nTitle);
+      if (value !== undefined) el.setAttribute('title', value);
     });
     document.querySelectorAll('[data-i18n-content]').forEach((el) => {
       const value = isEs ? el.dataset.i18nContentEs : lookup(currentLang, el.dataset.i18nContent);
