@@ -111,3 +111,51 @@ document.addEventListener('languagechange', () => {
   if (form.querySelector('.form-field.has-error')) validateForm();
   if (feedbackKey) feedback.textContent = t(feedbackKey);
 });
+
+// Legal dialogs (terms and privacy) opened from the footer and the contact form
+let lastLegalTrigger = null;
+
+function openLegal(id, trigger) {
+  const dialog = document.getElementById(id);
+  if (!dialog) return;
+  lastLegalTrigger = trigger || null;
+  if (typeof dialog.showModal === 'function') {
+    dialog.showModal();
+  } else {
+    dialog.setAttribute('open', '');
+  }
+  document.body.classList.add('legal-open');
+  dialog.querySelector('.legal-dialog-body').scrollTop = 0;
+}
+
+function closeLegal(dialog) {
+  if (typeof dialog.close === 'function') {
+    dialog.close();
+  } else {
+    dialog.removeAttribute('open');
+    dialog.dispatchEvent(new Event('close'));
+  }
+}
+
+document.querySelectorAll('[data-legal]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    openLegal(link.dataset.legal, link);
+  });
+});
+
+document.querySelectorAll('.legal-dialog').forEach((dialog) => {
+  dialog.querySelectorAll('[data-legal-close]').forEach((btn) => {
+    btn.addEventListener('click', () => closeLegal(dialog));
+  });
+
+  // Click on the backdrop (outside the box) closes the dialog
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) closeLegal(dialog);
+  });
+
+  dialog.addEventListener('close', () => {
+    document.body.classList.remove('legal-open');
+    if (lastLegalTrigger) lastLegalTrigger.focus();
+  });
+});

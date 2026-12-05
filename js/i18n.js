@@ -150,7 +150,8 @@
         email: 'Email',
         company: 'Transport company',
         message: 'Message',
-        terms: 'I accept the terms and conditions',
+        termsPrefix: 'I accept the',
+        termsLink: 'terms and conditions',
         mail: 'Email',
         hours: 'Hours',
         hoursValue: 'Mon–Fri: 9am–6pm',
@@ -166,6 +167,41 @@
       ctaBox: {
         title: "Start anticipating your fleet's maintenance",
         text: 'Book a demo with our team. No credit card required.'
+      },
+      legal: {
+        close: 'Close',
+        understood: 'Got it',
+        updated: 'Last updated: December 5, 2026',
+        terms: {
+          title: 'Terms and conditions',
+          h1: '1. Acceptance',
+          p1: "By using FleetCare's landing page, demo or web application you accept these terms. If you do not agree with them, do not use the service.",
+          h2: '2. The service',
+          p2: 'FleetCare is a platform to record inspections, incidents, mileage and maintenance of light-cargo vehicles, and to alert the fleet manager about upcoming or overdue maintenance.',
+          h3: '3. Accounts',
+          p3: 'Each user is responsible for keeping their password private and for the information they record. A fleet manager can only see and manage the vehicles of their own fleet.',
+          h4: '4. Acceptable use',
+          p4: 'You must not use FleetCare to record false information, access data from other fleets or try to disrupt the platform.',
+          h5: '5. Limitation of liability',
+          p5: "FleetCare's alerts help you plan maintenance; they do not replace an inspection by a qualified mechanic or the vehicle manufacturer's instructions.",
+          h6: '6. Changes and contact',
+          p6: 'We may update these terms; the date of the latest version is shown at the top. If you have questions, write to contacto@fleetcare.pe.'
+        },
+        privacy: {
+          title: 'Privacy policy',
+          h1: '1. What data we collect',
+          p1: "The data you enter in the demo form (first name, last name, email, company and message) and, inside the application, your account data and your fleet's operational data: vehicles, drivers, mileage, inspections, incidents with their photos and maintenance.",
+          h2: '2. What we use it for',
+          p2: "To answer your demo request, give you access to your account and calculate your units' maintenance alerts. We do not sell your data or use it for advertising.",
+          h3: '3. Who can see it',
+          p3: 'Only the authorized users of your fleet. The data is hosted by the cloud infrastructure providers we use to run the service.',
+          h4: '4. How we protect it',
+          p4: 'Passwords are stored encrypted and the application requires signing in. Each fleet manager can only see the information of their own fleet.',
+          h5: '5. Your rights',
+          p5: "Under Peru's Personal Data Protection Law (Law No. 29733), you can ask to access, correct or delete your data by writing to contacto@fleetcare.pe.",
+          h6: '6. Local storage',
+          p6: 'The landing page stores the language you chose (ES/EN) in your browser to remember it on your next visit. We do not use tracking cookies.'
+        }
       },
       footer: {
         tagline: 'Preventive maintenance and telematics for light-cargo fleets.',

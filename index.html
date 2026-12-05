@@ -478,7 +478,7 @@
 
           <label class="checkbox-field">
             <input type="checkbox" id="terms" name="terms" required>
-            <span data-i18n="contact.terms">Acepto los términos y condiciones</span>
+            <span><span data-i18n="contact.termsPrefix">Acepto los</span> <a href="#terminos" class="inline-link" data-legal="terms-dialog" data-i18n="contact.termsLink">términos y condiciones</a></span>
           </label>
 
           <button type="submit" class="btn btn-primary" data-i18n="cta.demo">Solicitar demo</button>
@@ -571,8 +571,8 @@
 
       <div class="footer-col">
         <h3>Legal</h3>
-        <a href="#" data-i18n="footer.terms">Términos</a>
-        <a href="#" data-i18n="footer.privacy">Privacidad</a>
+        <a href="#terminos" data-legal="terms-dialog" data-i18n="footer.terms">Términos</a>
+        <a href="#privacidad" data-legal="privacy-dialog" data-i18n="footer.privacy">Privacidad</a>
         <a href="#" data-i18n="footer.claims">Reclamaciones</a>
       </div>
     </div>
@@ -583,6 +583,58 @@
     </div>
   </div>
 </footer>
+
+
+<dialog id="terms-dialog" class="legal-dialog" aria-labelledby="terms-dialog-title">
+  <div class="legal-dialog-header">
+    <h2 id="terms-dialog-title" data-i18n="legal.terms.title">Términos y condiciones</h2>
+    <button type="button" class="legal-close" data-legal-close aria-label="Cerrar" data-i18n-aria="legal.close">&times;</button>
+  </div>
+  <div class="legal-dialog-body">
+    <p class="legal-updated" data-i18n="legal.updated">Última actualización: 5 de diciembre de 2026</p>
+      <h3 data-i18n="legal.terms.h1">1. Aceptación</h3>
+      <p data-i18n="legal.terms.p1">Al usar la landing page, la demo o la aplicación web de FleetCare aceptas estos términos. Si no estás de acuerdo con ellos, no uses el servicio.</p>
+      <h3 data-i18n="legal.terms.h2">2. El servicio</h3>
+      <p data-i18n="legal.terms.p2">FleetCare es una plataforma para registrar inspecciones, incidencias, kilometraje y mantenimientos de vehículos de carga ligera, y para alertar al jefe de flota sobre mantenimientos próximos o vencidos.</p>
+      <h3 data-i18n="legal.terms.h3">3. Cuentas</h3>
+      <p data-i18n="legal.terms.p3">Cada usuario es responsable de mantener en reserva su contraseña y de la información que registra. El jefe de flota solo puede ver y gestionar los vehículos de su propia flota.</p>
+      <h3 data-i18n="legal.terms.h4">4. Uso permitido</h3>
+      <p data-i18n="legal.terms.p4">No debes usar FleetCare para registrar información falsa, acceder a datos de otras flotas ni intentar afectar el funcionamiento de la plataforma.</p>
+      <h3 data-i18n="legal.terms.h5">5. Limitación de responsabilidad</h3>
+      <p data-i18n="legal.terms.p5">Las alertas de FleetCare son una ayuda para planificar el mantenimiento y no reemplazan la revisión de un mecánico calificado ni las indicaciones del fabricante del vehículo.</p>
+      <h3 data-i18n="legal.terms.h6">6. Cambios y contacto</h3>
+      <p data-i18n="legal.terms.p6">Podemos actualizar estos términos; la fecha de la última versión aparece al inicio. Si tienes dudas, escríbenos a contacto@fleetcare.pe.</p>
+  </div>
+  <div class="legal-dialog-footer">
+    <button type="button" class="btn btn-primary" data-legal-close data-i18n="legal.understood">Entendido</button>
+  </div>
+</dialog>
+
+<dialog id="privacy-dialog" class="legal-dialog" aria-labelledby="privacy-dialog-title">
+  <div class="legal-dialog-header">
+    <h2 id="privacy-dialog-title" data-i18n="legal.privacy.title">Política de privacidad</h2>
+    <button type="button" class="legal-close" data-legal-close aria-label="Cerrar" data-i18n-aria="legal.close">&times;</button>
+  </div>
+  <div class="legal-dialog-body">
+    <p class="legal-updated" data-i18n="legal.updated">Última actualización: 5 de diciembre de 2026</p>
+      <h3 data-i18n="legal.privacy.h1">1. Qué datos recopilamos</h3>
+      <p data-i18n="legal.privacy.p1">Los datos que ingresas en el formulario de demo (nombre, apellido, correo, empresa y mensaje) y, dentro de la aplicación, los datos de tu cuenta y de la operación de tu flota: vehículos, conductores, kilometraje, inspecciones, incidencias con sus fotos y mantenimientos.</p>
+      <h3 data-i18n="legal.privacy.h2">2. Para qué los usamos</h3>
+      <p data-i18n="legal.privacy.p2">Para responder tu solicitud de demo, dar acceso a tu cuenta y calcular las alertas de mantenimiento de tus unidades. No vendemos tus datos ni los usamos con fines publicitarios.</p>
+      <h3 data-i18n="legal.privacy.h3">3. Quién puede verlos</h3>
+      <p data-i18n="legal.privacy.p3">Solo los usuarios autorizados de tu flota. Los datos se alojan en proveedores de infraestructura en la nube que usamos para operar el servicio.</p>
+      <h3 data-i18n="legal.privacy.h4">4. Cómo los protegemos</h3>
+      <p data-i18n="legal.privacy.p4">Las contraseñas se guardan cifradas y el acceso a la aplicación requiere iniciar sesión. Cada jefe de flota solo puede consultar la información de su propia flota.</p>
+      <h3 data-i18n="legal.privacy.h5">5. Tus derechos</h3>
+      <p data-i18n="legal.privacy.p5">De acuerdo con la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, puedes pedir acceder a tus datos, corregirlos o eliminarlos escribiendo a contacto@fleetcare.pe.</p>
+      <h3 data-i18n="legal.privacy.h6">6. Almacenamiento local</h3>
+      <p data-i18n="legal.privacy.p6">La landing page guarda en tu navegador el idioma que elegiste (ES/EN) para recordarlo en tu próxima visita. No usamos cookies de seguimiento.</p>
+  </div>
+  <div class="legal-dialog-footer">
+    <button type="button" class="btn btn-primary" data-legal-close data-i18n="legal.understood">Entendido</button>
+  </div>
+</dialog>
+
 
 <script src="js/i18n.js"></script>
 <script src="js/script.js"></script>
